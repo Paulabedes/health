@@ -1,0 +1,18 @@
+h1 {
+    color: red;
+}
+h2 {
+    color: green;
+}
+h4 {
+    color: purple;
+}
+p {
+    color: #000;
+}
+
+.img2 { 
+float: right; 
+max-width: 500px; 
+margin-left: 20px; 
+} 
